@@ -15,6 +15,7 @@
 <body>
 
 <div class="cursor-glow"></div>
+
 <div class="page-loader" id="pageLoader">
   <div class="loader-logo">MG <span>MOBILES</span></div>
   <div class="loader-line"></div>
@@ -22,7 +23,6 @@
 
 <header class="navbar">
   <a href="#home" class="logo">📱 MG <span>MOBILES</span></a>
-
   <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
 
   <nav id="navLinks">
@@ -33,6 +33,7 @@
     <a href="#compare">Compare <b id="compareCount">0</b></a>
     <a href="#cart">Cart <b id="cartCount">0</b></a>
     <a href="#orders">Orders</a>
+    <a href="#reviews">Reviews</a>
     <a href="#admin">Admin</a>
   </nav>
 
@@ -40,7 +41,6 @@
 </header>
 
 <main>
-  <!-- HERO -->
   <section class="hero" id="home">
     <div class="hero-content reveal">
       <span class="tag">⭐ PREMIUM SMARTPHONE STORE</span>
@@ -62,7 +62,6 @@
     </div>
   </section>
 
-  <!-- STATS -->
   <section class="stats reveal">
     <div><strong>8+</strong><span>Smartphones</span></div>
     <div><strong>6+</strong><span>Brands</span></div>
@@ -70,7 +69,6 @@
     <div><strong>100%</strong><span>Digital Experience</span></div>
   </section>
 
-  <!-- MOBILES -->
   <section class="section" id="mobiles">
     <div class="section-heading reveal">
       <div>
@@ -82,45 +80,46 @@
 
     <div class="filters reveal">
       <input type="search" id="searchInput" placeholder="🔍 Search mobiles...">
+
       <select id="brandFilter">
         <option value="">All Brands</option>
-        <option value="Apple">Apple</option>
-        <option value="Samsung">Samsung</option>
-        <option value="OnePlus">OnePlus</option>
-        <option value="Google">Google</option>
-        <option value="Redmi">Redmi</option>
-        <option value="Vivo">Vivo</option>
-        <option value="Oppo">Oppo</option>
-        <option value="Realme">Realme</option>
+        <option>Apple</option>
+        <option>Samsung</option>
+        <option>OnePlus</option>
+        <option>Google</option>
+        <option>Redmi</option>
+        <option>Vivo</option>
+        <option>Oppo</option>
+        <option>Realme</option>
       </select>
+
       <select id="priceFilter">
         <option value="">All Prices</option>
         <option value="low">Below ₹20,000</option>
         <option value="medium">₹20,000 - ₹50,000</option>
         <option value="high">Above ₹50,000</option>
       </select>
+
       <select id="sortFilter">
         <option value="">Default Sort</option>
         <option value="low">Price: Low to High</option>
         <option value="high">Price: High to Low</option>
         <option value="name">Name: A to Z</option>
       </select>
+
       <button class="btn small" id="voiceBtn">🎤 Voice</button>
     </div>
 
     <div class="product-grid" id="productGrid"></div>
   </section>
 
-  <!-- AI FINDER -->
   <section class="section ai-section" id="ai">
-    <div class="reveal">
-      <span class="tag">SMART TECHNOLOGY</span>
-      <h2>🤖 AI Mobile Finder</h2>
-      <p>Find a suitable mobile based on your budget and usage.</p>
-    </div>
+    <span class="tag">SMART TECHNOLOGY</span>
+    <h2>🤖 AI Mobile Finder</h2>
+    <p>Find a suitable mobile based on your budget and usage.</p>
 
-    <div class="ai-form reveal">
-      <input type="number" id="aiBudget" placeholder="Enter your budget (₹)">
+    <div class="ai-form">
+      <input type="number" id="aiBudget" placeholder="Enter your budget (₹)" min="1">
       <select id="aiUsage">
         <option value="all">All Purpose</option>
         <option value="camera">Camera</option>
@@ -132,7 +131,7 @@
 
     <div class="ai-result" id="aiResult"></div>
 
-    <div class="chat-box reveal">
+    <div class="chat-box">
       <h3>💬 MG Smart Assistant</h3>
       <div class="chat-messages" id="chatMessages"></div>
       <form class="chat-form" id="chatForm">
@@ -142,18 +141,12 @@
     </div>
   </section>
 
-  <!-- WISHLIST -->
   <section class="section" id="wishlist">
-    <div class="section-heading">
-      <div>
-        <span class="tag">YOUR FAVOURITES</span>
-        <h2>❤️ My Wishlist</h2>
-      </div>
-    </div>
+    <span class="tag">YOUR FAVOURITES</span>
+    <h2>❤️ My Wishlist</h2>
     <div class="product-grid" id="wishlistGrid"></div>
   </section>
 
-  <!-- COMPARE -->
   <section class="section compare-section" id="compare">
     <span class="tag">SMART COMPARISON</span>
     <h2>⚖️ Compare Mobiles</h2>
@@ -161,7 +154,6 @@
     <div id="compareArea"></div>
   </section>
 
-  <!-- OFFERS -->
   <section class="section offers-section" id="offers">
     <div class="section-heading">
       <div>
@@ -169,6 +161,7 @@
         <h2>🎁 Exclusive Offers</h2>
       </div>
     </div>
+
     <div class="offer-grid">
       <div class="offer-card">
         <span>WELCOME OFFER</span>
@@ -176,12 +169,14 @@
         <p>For your shopping experience.</p>
         <button class="btn copyCoupon" data-code="WELCOME">Copy WELCOME</button>
       </div>
+
       <div class="offer-card">
         <span>PREMIUM DEAL</span>
         <h3>10% OFF</h3>
         <p>Save on your eligible cart total.</p>
         <button class="btn copyCoupon" data-code="MG10">Copy MG10</button>
       </div>
+
       <div class="offer-card">
         <span>SPECIAL SAVINGS</span>
         <h3>₹500 OFF</h3>
@@ -191,14 +186,12 @@
     </div>
   </section>
 
-  <!-- RECENTLY VIEWED -->
   <section class="section" id="recently">
     <span class="tag">YOUR ACTIVITY</span>
     <h2>🕒 Recently Viewed</h2>
     <div class="product-grid" id="recentGrid"></div>
   </section>
 
-  <!-- CART -->
   <section class="section cart-section" id="cart">
     <span class="tag">YOUR SHOPPING</span>
     <h2>🛒 Shopping Cart</h2>
@@ -214,38 +207,40 @@
     </div>
   </section>
 
-  <!-- CHECKOUT -->
   <section class="section checkout-section" id="checkout">
     <span class="tag">SECURE CHECKOUT DEMO</span>
     <h2>📦 Place Your Order</h2>
+
     <form class="checkout-form" id="checkoutForm">
       <input id="customerName" placeholder="Full Name" required>
-      <input id="customerPhone" type="tel" placeholder="10-digit Mobile Number" required>
+      <input id="customerPhone" type="tel" placeholder="10-digit Mobile Number" pattern="[6-9][0-9]{9}" maxlength="10" required>
       <textarea id="customerAddress" placeholder="Delivery Address" required></textarea>
+
       <select id="paymentMethod" required>
         <option value="">Select Payment Method</option>
         <option value="Cash on Delivery">Cash on Delivery</option>
         <option value="UPI Demo">UPI (Demo Only)</option>
       </select>
+
       <button class="btn" id="checkoutBtn" type="submit">Place Order</button>
     </form>
+
     <p class="muted">Demo checkout only. No real payment is collected.</p>
   </section>
 
-  <!-- ORDERS -->
   <section class="section" id="orders">
     <span class="tag">SHOPPING HISTORY</span>
     <h2>📋 My Orders</h2>
     <div id="orderHistory"></div>
   </section>
 
-  <!-- REVIEWS -->
   <section class="section review-section" id="reviews">
     <span class="tag">CUSTOMER FEEDBACK</span>
     <h2>⭐ Customer Reviews</h2>
 
     <form class="review-form" id="reviewForm">
       <input id="reviewName" placeholder="Your Name" required>
+
       <select id="reviewRating" required>
         <option value="5">⭐⭐⭐⭐⭐ - Excellent</option>
         <option value="4">⭐⭐⭐⭐ - Very Good</option>
@@ -253,14 +248,14 @@
         <option value="2">⭐⭐ - Average</option>
         <option value="1">⭐ - Poor</option>
       </select>
+
       <textarea id="reviewText" placeholder="Write your review..." required></textarea>
-      <button class="btn">Submit Review</button>
+      <button class="btn" type="submit">Submit Review</button>
     </form>
 
     <div id="reviewList"></div>
   </section>
 
-  <!-- ADMIN -->
   <section class="section admin-section" id="admin">
     <span class="tag">STORE MANAGEMENT DEMO</span>
     <h2>⚙️ Admin Dashboard</h2>
@@ -272,12 +267,13 @@
     </div>
 
     <h3>Add New Mobile</h3>
+
     <form class="admin-form" id="addProductForm">
       <input id="newName" placeholder="Mobile Name" required>
       <input id="newBrand" placeholder="Brand" required>
-      <input id="newPrice" type="number" placeholder="Price" required>
+      <input id="newPrice" type="number" min="1" placeholder="Price" required>
       <input id="newImage" type="url" placeholder="Image URL (optional)">
-      <button class="btn">Add Product</button>
+      <button class="btn" type="submit">Add Product</button>
     </form>
 
     <h3>Manage Products</h3>
